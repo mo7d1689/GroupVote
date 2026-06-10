@@ -1,0 +1,6 @@
+{
+  "name": "Group Story Scoring",
+  "description": "An interactive system for rating seven group stories from 1 to 5, featuring live tracking and a celebratory result countdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
